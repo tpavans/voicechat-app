@@ -21,3 +21,22 @@ google-services.json
 *.apk
 *.ap_
 *.aab
+
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Local config
+local.properties
+
+# Firebase
+google-services.json
+
+# APK / AAB
+*.apk
+*.aab

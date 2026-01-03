@@ -1,3 +1,0 @@
-com.example.voicechat.test
-style WhiteBackgroundDialogTheme
-style WhiteBackgroundTheme
