@@ -1,0 +1,6 @@
+com.example.voicechat.test.app-jetified-annotation-experimental-1.3.0-0 C:\Users\pavan\.gradle\caches\9.0-milestone-1\transforms\412ff3e9776d206e482263306e680ea8\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.voicechat.test.app-jetified-core-1.5.0-1 C:\Users\pavan\.gradle\caches\9.0-milestone-1\transforms\78271a4a261c5186d871da8e6b96364b\transformed\jetified-core-1.5.0\res
+com.example.voicechat.test.app-androidTest-2 D:\projects\VoiceChatApp\app\build\generated\res\resValues\androidTest\debug
+com.example.voicechat.test.app-mergeDebugAndroidTestResources-3 D:\projects\VoiceChatApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.voicechat.test.app-mergeDebugAndroidTestResources-4 D:\projects\VoiceChatApp\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.voicechat.test.app-merged_res-5 D:\projects\VoiceChatApp\app\build\intermediates\merged_res\debugAndroidTest

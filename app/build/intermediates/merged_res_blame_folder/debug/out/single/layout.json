@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\activity_user_list.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\activity_user_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\item_user_select.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\item_user_select.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\item_user.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\item_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\activity_signup.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\item_message_sent.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\item_message_sent.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\item_message_received.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\item_message_received.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\item_user_search.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\item_user_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\activity_create_group.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\activity_create_group.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\item_request.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\item_request.xml"
+    },
+    {
+        "merged": "com.example.voicechat.app-mergeDebugResources-66:/layout/fragment_user_list.xml",
+        "source": "com.example.voicechat.app-main-69:/layout/fragment_user_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\fragment_search.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\fragment_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\activity_chat.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\activity_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\activity_voice_profile.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\activity_voice_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\fragment_user_list.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\fragment_user_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\fragment_requests.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\fragment_requests.xml"
+    },
+    {
+        "merged": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-mergeDebugResources-66:\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\pavan\\.gradle\\daemon\\9.0-milestone-1\\com.example.voicechat.app-main-69:\\layout\\activity_settings.xml"
+    }
+]
