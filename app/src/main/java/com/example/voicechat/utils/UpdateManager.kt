@@ -17,35 +17,38 @@ class UpdateManager(private val context: Context) {
     
     suspend fun checkForUpdate(onNoUpdate: () -> Unit) {
         try {
-            val doc = db.collection("config").document("app_version").get().await()
-            if (doc.exists()) {
-                val latestVersionCode = doc.getLong("versionCode")?.toInt() ?: 0
-                val downloadUrl = doc.getString("downloadUrl") ?: ""
-                val forceUpdate = doc.getBoolean("forceUpdate") ?: false
-                
-                val currentVersionCode = BuildConfig.VERSION_CODE
-                
-                // Get skipped version
-                val prefs = context.getSharedPreferences("update_prefs", Context.MODE_PRIVATE)
-                val skippedVersion = prefs.getInt("skipped_version", 0)
-                
-                if (latestVersionCode > currentVersionCode && downloadUrl.isNotEmpty()) {
-                    // Check if user skipped this specific version (unless forced)
-                    if (!forceUpdate && latestVersionCode == skippedVersion) {
-                        onNoUpdate()
+            // Add timeout to prevent hanging on Splash Screen
+            kotlinx.coroutines.withTimeout(5000) {
+                val doc = db.collection("config").document("app_version").get().await()
+                if (doc.exists()) {
+                    val latestVersionCode = doc.getLong("versionCode")?.toInt() ?: 0
+                    val downloadUrl = doc.getString("downloadUrl") ?: ""
+                    val forceUpdate = doc.getBoolean("forceUpdate") ?: false
+                    
+                    val currentVersionCode = BuildConfig.VERSION_CODE
+                    
+                    // Get skipped version
+                    val prefs = context.getSharedPreferences("update_prefs", Context.MODE_PRIVATE)
+                    val skippedVersion = prefs.getInt("skipped_version", 0)
+                    
+                    if (latestVersionCode > currentVersionCode && downloadUrl.isNotEmpty()) {
+                        // Check if user skipped this specific version (unless forced)
+                        if (!forceUpdate && latestVersionCode == skippedVersion) {
+                            onNoUpdate()
+                        } else {
+                            showUpdateDialog(latestVersionCode, downloadUrl, forceUpdate, onNoUpdate)
+                        }
                     } else {
-                        showUpdateDialog(latestVersionCode, downloadUrl, forceUpdate, onNoUpdate)
+                        onNoUpdate()
                     }
                 } else {
+                    // Config not set up yet, proceed
                     onNoUpdate()
                 }
-            } else {
-                // Config not set up yet, proceed
-                onNoUpdate()
             }
         } catch (e: Exception) {
             e.printStackTrace()
-            // If check fails (offline), just let them in for now
+            // If check fails (offline or timeout), just let them in for now
             onNoUpdate()
         }
     }
